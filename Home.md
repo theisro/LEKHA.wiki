@@ -12,12 +12,12 @@ Lekha is always a work in progress. We are committed to remain open, accessible,
 
 Lekha is supported by the Goethe Institut-Bangalore and (Art)ScienceBLR.
 
-## ====== Lekha Documentation ======
+## Lekha Documentation
 
 **Everything you need to know about LEKHA.**
-## ====== First steps ======
+## First steps 
 
-## ====== Getting started guide ======
+## Getting started guide
 
 Tutorial for creating an Archive.
 
@@ -30,11 +30,11 @@ Tutorial for creating an Archive.
 4. Organise your archives. Drag your work into other series or categories if you wish.
 
 
-## ====== How the documentation is organized ======
+## How the documentation is organized 
 
-## ====== The development process ======
+## The development process 
 
-## ====== The LEKHA project ======
+## The LEKHA project 
 
 LEKHA(Lists, Exhibition and Knowledge Hueristics for Art and Archives)
 
@@ -43,7 +43,7 @@ Lekha aims to make artist archives easier and more accessible.
 The platform is an outcome of work done during the pandemic, in response to the difficulty of using existing archival software. Lekha aims to solve this problem by allowing artists to create, organize and share archives of their works easily.
 
 
-## == The Design Process ==
+## The Design Process 
 
 LEKHA has a unique take on archives. Media files in LEKHA are called "ART". Art could be documents, sound files, video, texts, STL files or any other file that you might think of. LEKHA does not discriminate. 
 ART is added to the ARCHIVE using a process called ARCHIVING. 
@@ -58,7 +58,7 @@ There are 2 entities in LEKHA - Objects and Processes. Objects include Users, Ar
 
 
 
-## ====== Lekha Versions ======
+## Lekha Versions
 
 [[1a|1a]]
 
@@ -76,7 +76,7 @@ There are 2 entities in LEKHA - Objects and Processes. Objects include Users, Ar
 
 [[1h|1h]]
 
-## ====== Version Changelog ======
+##  Version Changelog 
 
 [[1a Changelog|1a Changelog]]
 
