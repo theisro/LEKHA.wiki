@@ -25,7 +25,7 @@ Tutorial for creating an Archive.
 
 1. Get an account by signing up.
 
-2. Add a category. A category is a folder that organised your work. Eg: Paintings, costumes..etc.
+2. Add a category. A category is a folder that organises your work. Eg: Paintings, costumes..etc.
 
 3. Add work.In a new work tab you can add all the files associated with that work as well as any metadata pertaining to the work. Work could be files such as .jpg.
 
