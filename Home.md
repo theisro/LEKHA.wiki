@@ -4,7 +4,7 @@ This wiki documents several aspects of lekha, such as our philosophy behind crea
 
 # About Lekha
 
-Lekha is a project by the Software Design Research group at The Indian Sonic Research Organisation (theISRO). Lekha aims to make artist archives easier and more accessible. 
+Lekha is a project by the Software Design Research group at The Indian Sonic Research Organisation (theISRO). Lekha aims to make the process of creating artist archives easier and more accessible. 
 
 The platform is an outcome of work done during the pandemic, in response to the difficulty of using existing archival software. Lekha aims to solve this problem by allowing artists to create, organize and share archives of their works easily.
 
