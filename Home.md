@@ -45,7 +45,7 @@ The platform is an outcome of work done during the pandemic, in response to the 
 
 ## The Design Process 
 
-LEKHA has a unique take on archives. Media files in LEKHA are called "ART". Art could be documents, sound files, video, texts, STL files or any other file that you might think of. LEKHA does not discriminate. 
+The code base of LEKHA mirrors the act of archiving and the structure of archives in the real world. Media files in LEKHA are called "ART". Art could be documents, sound files, video, texts, STL files or any other file that you might think of. LEKHA does not discriminate. 
 ART is added to the ARCHIVE using a process called ARCHIVING. 
 The act of "ARCHIVING" could include creating, adding, changing or even deleting ARCHIVES. These metaphors with the real world act of archiving also apply to the software design philosophy. For example:
 
