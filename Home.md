@@ -54,6 +54,32 @@ The act of "ARCHIVING" could include creating, adding, changing or even deleting
 is a human readable object and a method that could be used to add to an archive. 
 
 There are 2 entities in LEKHA - Objects and Processes. Objects include Users, Archives, Artists, Institutions. Processes include that of Archiving - adding, deleting,creating, cataloging..etc.
+The Archive can be thought of as a Meta File Folder. The contents of an Archive are Files which may exist on their own or under other File Folders. 
+
+The Archive, therefore is nothing but a giant FILE folder. The difference between a regular Folder on your computer and LEKHA is that each folder and each file in LEKHA is associated with METADATA.
+METADATA is nothing but any field of data that is associated with a file or a folder. For Example, a file that represents a photograph could have METADATA that ranges from the name of the photographer, the subject and dimensions of the photograph to information that is of interest to an archivist of art – where is this photograph now? What period of the artist career does it belong to? Both the FILE, the FOLDER and the METADATA have to be represented spatially to the modern user of an archive.
+
+The spatial way of organizing files – to look like a physical object dates back to the early days of the GUI to XEROX PARC’s Alto.
+
+In order to design this archive, we have to add another layer of abstraction to the terminology of FILES, FOLDERS and METADATA. 
+
+An archive from the viewpoint or perspective of an artist contains “Art”.  The files that we are referring to however represent or point to this “Art”. Our database does not care about what kind of art is made by the artist. However, this “art” lives in our archives as a document – a pdf, txt or word document, as an image or a sound file or some other format that we have yet to imagine or conceive.
+
+
+ARCHIVES CONTAIN ART
+
+
+The act of “ARCHIVING” consists of adding, deleting, creating, tagging, sharing..etc. These process’s are what makes an ARCHIVE. 
+
+An ARCHIVIST creates an ARCHIVE using the process and technique of ARCHIVING.
+
+Once we are clear that archives contain art and that a process called archiving is applied to both the ART and the ARCHIVE, we can get a clearer picture on how we should structure our code and database.
+
+
+
+
+
+
 
 
 
