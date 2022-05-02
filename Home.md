@@ -49,8 +49,9 @@ LEKHA has a unique take on archives. Media files in LEKHA are called "ART". Art 
 ART is added to the ARCHIVE using a process called ARCHIVING. 
 The act of "ARCHIVING" could include creating, adding, changing or even deleting ARCHIVES. These metaphors with the real world act of archiving also apply to the software design philosophy. For example:
 
-'''***myArchive = Archiving.add(ARCHIVE_NAME, ART.filename)**
-myArchive.update()'''
+`myArchive = Archiving.add(ARCHIVE_NAME, ART.filename)`
+
+`myArchive.update()`
 
 is a human readable object and a method that could be used to add to an archive. 
 
@@ -67,7 +68,7 @@ In order to design this archive, we have to add another layer of abstraction to 
 An archive from the viewpoint or perspective of an artist contains “Art”.  The files that we are referring to however represent or point to this “Art”. Our database does not care about what kind of art is made by the artist. However, this “art” lives in our archives as a document – a pdf, txt or word document, as an image or a sound file or some other format that we have yet to imagine or conceive.
 
 
-ARCHIVES CONTAIN ART
+**ARCHIVES CONTAIN ART**
 
 
 The act of “ARCHIVING” consists of adding, deleting, creating, tagging, sharing..etc. These process’s are what makes an ARCHIVE. 
